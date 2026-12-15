@@ -30,7 +30,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 section{padding-block:clamp(72px,10vw,150px)}
 
 /* ---------- type ---------- */
-.h-xxl,.h-xl,.h-l{font-weight:600;letter-spacing:-.05em;line-height:.98}
+.h-xxl,.h-xl,.h-l{word-break:auto-phrase;text-wrap:balance;font-weight:600;letter-spacing:-.05em;line-height:.98}
 .h-xxl{font-size:clamp(52px,10.4vw,168px)}
 .h-xl{font-size:clamp(40px,7vw,112px)}
 .h-l{font-size:clamp(30px,4.4vw,68px);line-height:1.08}
@@ -137,6 +137,10 @@ html[lang=ja] .h-l{letter-spacing:-.04em;line-height:1.2}
 .portrait img:hover{transform:rotate(0)}
 .portrait .sticker{position:absolute;left:-14px;bottom:-14px;background:var(--navy);color:var(--off);font-weight:600;font-size:15px;line-height:1.3;padding:14px 18px;border-radius:16px;transform:rotate(-4deg);letter-spacing:-.01em}
 
+.panel{aspect-ratio:1/1;border-radius:var(--r);background:var(--lav);padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2.5deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.panel:hover{transform:rotate(0)}
+.panel b{font-size:clamp(44px,5.6vw,92px);font-weight:600;letter-spacing:-.055em;line-height:.95}
+.panel span{font-size:15px;font-weight:600;border-top:1.5px solid var(--black);padding-top:12px}
 /* ---------- profile ---------- */
 .prof{background:var(--white);border-radius:var(--r);padding:clamp(8px,1.4vw,20px) clamp(20px,3vw,48px)}
 .prof dl{display:grid;grid-template-columns:minmax(120px,220px) 1fr}
@@ -303,8 +307,10 @@ footer nav a:hover{text-decoration:underline}
       <p data-ja="いま力を入れているのは、Beauty・Wellness・Food のD2Cブランドです。急成長してEC体制が追いつかない、複数チャネルを動かしているのに方針が定まらない、売上を伸ばしながらブランド価値も守りたい——そんなフェーズのブランドに、社員と同じ目線で並走するパートナーでありたいと思っています。" data-en="My current focus is Beauty, Wellness and Food D2C brands: those growing fast with an e-commerce setup that can't keep up, running many channels without a settled direction, or wanting to grow sales while protecting brand value. I want to be the partner who runs beside you with the same eyes as your own team.">いま力を入れているのは、Beauty・Wellness・Food のD2Cブランドです。急成長してEC体制が追いつかない、複数チャネルを動かしているのに方針が定まらない、売上を伸ばしながらブランド価値も守りたい——そんなフェーズのブランドに、社員と同じ目線で並走するパートナーでありたいと思っています。</p>
     </div>
     <div class="portrait rv">
-      <img src="image/profile.jpg" alt="中川千尋 / Chihiro Nakagawa" loading="lazy">
-      <div class="sticker" data-ja="Brand Growth<br>Manager" data-en="Brand Growth<br>Manager">Brand Growth<br>Manager</div>
+      <div class="panel">
+        <b>Brand<br>Growth<br>Manager.</b>
+        <span data-ja="EC・ブランド成長の伴走者" data-en="Your partner in e-commerce growth">EC・ブランド成長の伴走者</span>
+      </div>
     </div>
   </div>
 </section>
